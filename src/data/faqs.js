@@ -2,12 +2,12 @@ export const FAQS = [
   {
     question: 'How can I book a cab in Tirupati?',
     answer:
-      'You can book directly through our quick booking form on this website, send your trip details on WhatsApp, or call us at 8886707046. Share your pickup point, destination, date, time, and passenger count to receive clear fare details and confirmation.',
+      'You can book directly through our quick booking form on this website, send your trip details on WhatsApp, or call us at 8886707046 / 8885557046. Share your pickup point, destination, date, time, and passenger count to receive clear fare details and confirmation.',
   },
   {
     question: 'What are the cab rental rates?',
     answer:
-      'Reference per-kilometre rates start at ₹15/km for Sedans (Toyota Etios, Maruti Swift Dzire, Honda Amaze), ₹18/km for Toyota Taisor, ₹20/km for Maruti Ertiga and Toyota Innova, ₹22/km for Innova Crysta, ₹25/km for Innova Hycross, ₹29/km for 12-seater Tempo Traveller, ₹35/km for 17-seater Tempo Traveller, ₹40/km for Force Urbania, and ₹45/km for SML 22-seater Mini Bus. Day rentals and driver allowances apply as per the trip plan and are confirmed upfront.',
+      'Reference per-kilometre rates start at ₹14/km for Toyota Etios and Maruti Swift Dzire, ₹15/km for Honda Amaze and Toyota Taisor, ₹19/km for Maruti Ertiga, ₹21/km for Toyota Innova, ₹23/km for Innova Crysta, ₹25/km for Innova Hycross, ₹29/km for 12-seater Tempo Traveller, ₹35/km for 17-seater Tempo Traveller, ₹40/km for Force Urbania, and ₹45/km for SML 22-seater Mini Bus. Day rentals and driver allowances apply as per the trip plan and are confirmed upfront.',
   },
   {
     question: 'Do you provide Tirumala Darshan transportation?',
@@ -32,6 +32,6 @@ export const FAQS = [
   {
     question: 'How can I contact you for booking?',
     answer:
-      'You can call or WhatsApp us on 8886707046, email us at tirumalatirupaticab@gmail.com, or visit us at 20/1/440-B, SK Down Masjid Street, Korlagunta, Maruthi Nagar, Tirupati, Andhra Pradesh.',
+      'You can call or WhatsApp us on 8886707046 (or call 8885557046), email us at tirumalatirupaticab@gmail.com, or visit us at 20/1/440-B, SK Down Masjid Street, Korlagunta, Maruthi Nagar, Tirupati, Andhra Pradesh.',
   },
 ];

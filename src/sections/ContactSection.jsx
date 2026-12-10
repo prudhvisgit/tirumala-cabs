@@ -103,6 +103,13 @@ export default function ContactSection() {
                   >
                     +91 {BUSINESS_INFO.phoneDisplay}
                   </a>
+                  <a
+                    href={BUSINESS_INFO.secondaryTelLink}
+                    className="block font-display text-base font-semibold text-slate-700 hover:text-royal-700 mt-0.5"
+                  >
+                    +91 {BUSINESS_INFO.secondaryPhoneDisplay}{' '}
+                    <span className="text-xs font-medium text-slate-500">(Secondary)</span>
+                  </a>
                 </div>
               </div>
 

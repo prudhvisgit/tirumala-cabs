@@ -41,9 +41,9 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-4 space-y-4">
             <div className="flex items-center gap-3.5">
-              <div className="w-14 h-14 rounded-2xl bg-white p-1 flex items-center justify-center shadow-md shrink-0">
+              <div className="w-14 h-14 rounded-2xl bg-white p-1.5 flex items-center justify-center shadow-md shrink-0">
                 <img
-                  src="/images/logo.png"
+                  src="/images/logo-icon.png"
                   alt="TIRUMALA TIRUPATI CABS Logo"
                   className="w-full h-full object-contain"
                 />
@@ -134,13 +134,23 @@ export default function Footer() {
               Contact Details
             </h3>
             <div className="space-y-3.5 text-sm">
-              <a
-                href={BUSINESS_INFO.telLink}
-                className="flex items-start gap-3 text-slate-300 hover:text-gold-400 transition-colors"
-              >
+              <div className="flex items-start gap-3 text-slate-300">
                 <Phone className="w-4 h-4 text-gold-400 shrink-0 mt-1" />
-                <span>+91 {BUSINESS_INFO.phoneDisplay}</span>
-              </a>
+                <div className="space-y-1">
+                  <a
+                    href={BUSINESS_INFO.telLink}
+                    className="block hover:text-gold-400 transition-colors"
+                  >
+                    +91 {BUSINESS_INFO.phoneDisplay}
+                  </a>
+                  <a
+                    href={BUSINESS_INFO.secondaryTelLink}
+                    className="block text-slate-400 hover:text-gold-400 transition-colors"
+                  >
+                    +91 {BUSINESS_INFO.secondaryPhoneDisplay}
+                  </a>
+                </div>
+              </div>
               <a
                 href={BUSINESS_INFO.emailLink}
                 className="flex items-start gap-3 text-slate-300 hover:text-gold-400 transition-colors break-all"

@@ -33,7 +33,7 @@ export default function HeroSection({ onOpenBooking }) {
       <div className="relative min-h-[560px] lg:min-h-[620px] flex items-center overflow-hidden">
         <img
           src="/images/hero-tirumala-ghat.jpg"
-          alt="Scenic Tirumala ghat road with cab driving through green hills in Tirupati"
+          alt="Tirumala Sri Venkateswara Swamy Temple and sacred Tirumala hills"
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
         {/* Clean navy gradient overlay for high-contrast readability */}

@@ -46,9 +46,9 @@ export default function BookingModal({ isOpen, onClose, selectedVehicle, selecte
             {/* Modal Header */}
             <div className="bg-navy-900 text-white px-6 py-5 flex items-start justify-between gap-4">
               <div className="flex items-center gap-3.5">
-                <div className="w-12 h-12 rounded-2xl bg-white p-1 flex items-center justify-center shadow-sm shrink-0">
+                <div className="w-12 h-12 rounded-2xl bg-white p-1.5 flex items-center justify-center shadow-sm shrink-0">
                   <img
-                    src="/images/logo.png"
+                    src="/images/logo-icon.png"
                     alt="TIRUMALA TIRUPATI CABS Logo"
                     className="w-full h-full object-contain"
                   />

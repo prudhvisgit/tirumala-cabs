@@ -5,6 +5,9 @@ export const BUSINESS_INFO = {
   phoneDisplay: '8886707046',
   phoneFormatted: '+91 88867 07046',
   telLink: 'tel:+918886707046',
+  secondaryPhoneDisplay: '8885557046',
+  secondaryPhoneFormatted: '+91 88855 57046',
+  secondaryTelLink: 'tel:+918885557046',
   whatsappNumber: '918886707046', // International format without '+' for wa.me
   email: 'tirumalatirupaticab@gmail.com',
   emailLink: 'mailto:tirumalatirupaticab@gmail.com',

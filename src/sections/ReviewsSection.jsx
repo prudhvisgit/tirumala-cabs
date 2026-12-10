@@ -53,9 +53,9 @@ export default function ReviewsSection() {
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
               <div className="space-y-3 max-w-xl">
                 <div className="flex items-center gap-3.5">
-                  <div className="w-14 h-14 rounded-2xl bg-white p-1 flex items-center justify-center shadow-md shrink-0">
+                  <div className="w-14 h-14 rounded-2xl bg-white p-1.5 flex items-center justify-center shadow-md shrink-0">
                     <img
-                      src="/images/logo.png"
+                      src="/images/logo-icon.png"
                       alt="TIRUMALA TIRUPATI CABS Logo"
                       className="w-full h-full object-contain"
                     />

@@ -124,21 +124,15 @@ export default function Navbar({ onOpenBooking }) {
         <button
           type="button"
           onClick={() => handleNavClick(NAV_ITEMS[0])}
-          className="flex items-center gap-2.5 text-left group focus:outline-none"
+          className="flex items-center text-left group focus:outline-none shrink-0"
+          aria-label="TIRUMALA TIRUPATI CABS Home"
         >
           <img
             src="/images/logo.png"
             alt="TIRUMALA TIRUPATI CABS Logo"
-            className="w-11 h-11 sm:w-12 sm:h-12 object-contain rounded-xl shrink-0"
+            className="h-10 sm:h-12 w-auto object-contain shrink-0"
           />
-          <div className="leading-tight">
-            <span className="block font-display font-extrabold text-sm sm:text-base tracking-tight text-navy-900">
-              TIRUMALA TIRUPATI CABS
-            </span>
-            <span className="block text-[11px] font-medium text-royal-700 tracking-wide">
-              Tirupati • Tirumala Travel
-            </span>
-          </div>
+          <span className="sr-only">TIRUMALA TIRUPATI CABS</span>
         </button>
 
         {/* Desktop Links */}
