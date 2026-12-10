@@ -36,9 +36,9 @@ export default function HeroSection({ onOpenBooking }) {
           alt="Tirumala Sri Venkateswara Swamy Temple and sacred Tirumala hills"
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
-        {/* Clean navy gradient overlay for high-contrast readability */}
-        <div className="absolute inset-0 bg-gradient-to-r from-navy-950/90 via-navy-900/75 to-navy-950/45" />
-        <div className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-transparent to-navy-950/30" />
+        {/* Subtle navy gradient overlay to keep text readable while showcasing the hero image */}
+        <div className="absolute inset-0 bg-gradient-to-r from-navy-950/65 via-navy-900/30 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-navy-950/50 via-transparent to-transparent" />
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24 w-full">
           <motion.div
